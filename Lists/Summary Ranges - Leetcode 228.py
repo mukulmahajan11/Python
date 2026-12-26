@@ -16,5 +16,5 @@ class Solution:
             i += 1
 
         return ans
-        # Time: O(n)
+        ## Time: O(n)
         # Space: O(n)
