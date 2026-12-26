@@ -17,5 +17,5 @@ class Solution:
 
         return d.next
 
-# Time Complexity: O(n)
+## Time Complexity: O(n)
 # Space Complexity: O(1)
