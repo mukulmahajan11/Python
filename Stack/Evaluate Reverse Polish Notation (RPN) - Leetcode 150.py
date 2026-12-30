@@ -23,5 +23,5 @@ class Solution:
 
         return stk[0]
 
-# Time Complexity: O(n)
+## Time Complexity: O(n)
 # Space Complexity: O(n)
